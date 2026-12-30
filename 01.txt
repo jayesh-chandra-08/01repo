@@ -13,24 +13,5 @@ Advantages of Microservices:
 Eureka Discovery Client:
 Eureka is a service discovery tool developed by Netflix for managing microservices.
 - Eureka Server runs on port 8761 by default.
-- Eureka Discovery Clients communicate with the Eureka Server and register themselves in its registry.
-- The Eureka Server maintains a registry of available service instances.
-- Eureka clients typically send heartbeat signals every 30 seconds to inform the server that they are still available.
-- The Eureka Server uses this information to maintain the availability status of registered service instances.
-
-
-RestTemplate:
-
-RestTemplate is an HTTP client provided by Spring Framework that is used to call REST APIs from Spring Boot applications.
-- RestTemplate uses HTTP for communication between services.
-- It supports HTTP methods such as GET, POST, PUT, and DELETE.
-- It can send requests, receive responses, and convert response data into Java objects.
-- It is commonly used for synchronous communication between microservices.
-
-
-
-GIT:
-
-Git is a code version tool which is used for managing workspaces efficiently. It is a tool.
-GitHub is a cloud central repository for sharing the code globally.It is a repository.
+- Eureka 
 
